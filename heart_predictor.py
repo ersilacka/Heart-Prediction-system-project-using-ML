@@ -29,15 +29,7 @@ class HeartAttackPredictor:
         with open(model_path, 'rb') as f:
             self.model = pickle.load(f)
         print(f'Loaded model from {model_path}')
-    
-    def predict_proba(self, features_dict, threshold=0.5):
-        """
-        Predict heart attack probability for a single patient.
-        
-        Args:
-            features_dict: Dictionary with feature names as keys and values
-            threshold: Decision threshold (default 0.5)
-        
+
         Returns:
             Dictionary with probability and risk assessment
         """
